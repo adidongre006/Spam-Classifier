@@ -56,7 +56,10 @@ if st.button('Predict'):
     if result == 1:
         st.header('Spam')
     else:
-        st.header('Not a Spam ')
+        st.header('Not a Spam')
+        
+
+        
 
 
 
